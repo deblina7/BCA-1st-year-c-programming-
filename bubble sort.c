@@ -1,29 +1,29 @@
-#include <stdio.h>
-
-int main() {
-    int a[5], temp;
-
-    printf("Enter 5 numbers:\n");
-
-    for (int i = 0; i < 5; i++) {
-        scanf("%d", &a[i]);
-    }
-
-    // Bubble Sort (Descending)
-    for (int i = 0; i < 4; i++) {
-        for (int j = 0; j < 4 - i; j++) {
-            if (a[j] < a[j + 1]) { 
-                a[j] = a[j + 1];
-                a[j + 1] = temp;
-            }
-        }
-    }
-
-    printf("Sorted in descending order:\n");
-    for (int i = 0; i < 5; i++) {
-        printf("%d ", a[i]);
-    }
-
-    return 0;
+//w.a.p to perform Bubble Sort
+#include<stdio.h>
+int main(){
+	int i,j,n,temp;
+	printf("enter the size of the array");
+	scanf("%d",&n);
+	int a[n];
+	printf("Enter the array elements:");
+	for(i=0;i<n;i++){
+		scanf("%d",&a[i]);
+	}
+	 //Bubble Sort
+	 for(i=0;i<n;i++)
+	{
+	 	for(j=0;j<n-i;j++)
+		 {
+	 		if(a[j]>a[j+1]){
+	 			temp=a[j];
+	 			a[j]=a[j+1];
+	 			a[j+1]=temp;
+			 }
+		 }
+	}
+		 printf("Sorted array:\n");
+		 for(i=0;i<n;i++){
+		 	printf("%d",a[i]);
+		 }
+	 return 0;
 }
-
